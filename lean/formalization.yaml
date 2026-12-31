@@ -1,0 +1,186 @@
+version: v0.4
+project:
+  name: "On Douglas' conjecture for m-Kronecker quivers"
+  authors: ["So Okada"]
+  responsible_maintainers: ["So Okada"]
+  license: Apache-2.0
+  description: >-
+    For the quiver with two vertices and m parallel arrows, m ≥ 3, let Eₘ(a,b)
+    be the ordinary Euler characteristic of the moduli space of stable complex
+    representations of dimension (a,b). Along positive coprime pairs with
+    nonempty moduli space, log(Eₘ(a,b))/a has a joint limit as a tends to infinity
+    and b/a tends to any point of the closed interval between the roots of
+    x² − mx + 1. The limit depends continuously on the slope, vanishes at both
+    endpoints, and is positive in the interior. The formalization also treats
+    periodic growth at rational slopes, convergence at irrational slopes,
+    a uniform lower bound near slope one for three arrows, and an upper bound
+    in terms of the principal slope and binary entropy.
+classification:
+  arxiv: [math.RT, hep-th, math.AG, math.CO]
+  msc2020: ["16G20", "14D20", "05A16", "81T30"]
+sources:
+  - title: "On Douglas' conjecture for $m$-Kronecker quivers"
+    authors: ["So Okada"]
+    id: https://arxiv.org/abs/2611.04862v2
+    type: paper
+    relationship: formalizes
+    location: "Theorems 1.1, 5.12, 6.9, and 7.82 (both claims), and Corollary 10.12"
+    note: >-
+      The preprint and the Lean development are by the same author.
+      The statements and page references follow the published manuscript
+      in kronecker-euler-sources at commit 726a0b7c766465478be05d4c2ce513de47a5f468.
+      The TeX source is at https://github.com/so-okada/kronecker-euler-sources/blob/726a0b7c766465478be05d4c2ce513de47a5f468/manuscript/kronecker-entropy.tex
+      and the PDF is at https://github.com/so-okada/kronecker-euler-sources/blob/726a0b7c766465478be05d4c2ce513de47a5f468/manuscript/kronecker-entropy.pdf
+      (219 pages).
+      The Lean README links to each statement and explains its scope.
+      The Solution imports the full supporting proof library, including
+      the examples and the manuscript checks. The Challenge has six targets.
+  - title: Localization in quiver moduli spaces
+    authors: ["Thorsten Weist"]
+    id: https://arxiv.org/abs/0903.5442v2
+    type: paper
+    relationship: background
+    location: "Section 6.1, Conjecture 6.1"
+    note: >-
+      Weist records the continuity question attributed to Michael Douglas.
+      We use the nonempty coprime domain of Okada's Theorem 1.1.
+      The manuscript also uses localization to study the Euler characteristics.
+  - title: Cluster scattering diagrams via quiver moduli and tight gradings
+    authors: ["Amanda Burcroff", "Kyungyong Lee", "Lang Mou", "Gregg Musiker", "Markus Reineke"]
+    id: https://arxiv.org/abs/2511.14672v1
+    type: paper
+    relationship: adapts
+    note: >-
+      The finite counting model uses the connection between tight gradings
+      and Euler characteristics at coprime dimensions.
+  - title: On Chow Rings of Fine Moduli Spaces of Modules
+    authors: ["A. D. King", "Charles H. Walter"]
+    id: https://arxiv.org/abs/alg-geom/9403014
+    type: paper
+    relationship: adapts
+    note: "The formalization adapts the positivity argument for nonempty stable moduli."
+  - title: Refined GW/Kronecker correspondence
+    authors: ["Markus Reineke", "Thorsten Weist"]
+    id: https://arxiv.org/abs/1103.5283
+    type: paper
+    relationship: background
+    note: "The proof development uses the comparison with bipartite quiver moduli."
+  - title: General Representations of Quivers
+    authors: ["Aidan Schofield"]
+    id: https://doi.org/10.1112/plms/s3-65.1.46
+    type: paper
+    relationship: background
+    location: "Theorem 6.1, p. 62 (1992)"
+    note: >-
+      Okada cites Schofield's criterion for Schur roots in deriving (1.3).
+      For a nonzero proper subrepresentation of dimension (u,v) in a
+      representation of dimension (a,b), Schofield's inequality for the
+      Euler form reads m(av − bu) > 0.
+      KroneckerSchofieldNonemptiness.schofield_stability_sign proves its
+      equivalence to bu − av < 0 for m > 0.
+  - title: Birational classification of moduli spaces of representations of quivers
+    authors: ["Aidan Schofield"]
+    id: https://doi.org/10.1016/S0019-3577(01)80019-7
+    type: paper
+    relationship: background
+    location: "Theorem 4.1, p. 417 (2001)"
+    note: >-
+      For m ≥ 3, every positive root of the m-Kronecker quiver is a Schur
+      root. Okada cites this result for (1.3). The Lean theorem
+      KroneckerSchofieldNonemptiness.nonempty_iff proves directly that for
+      m ≥ 3 and positive a and b, the stable orbit space is nonempty if
+      and only if a² + b² − mab ≤ 1.
+      PalomarKronecker.theorem_1_1 uses the coprime case.
+  - title: Singularities and Topology of Hypersurfaces
+    authors: ["Alexandru Dimca"]
+    id: https://doi.org/10.1007/978-1-4612-4404-2
+    type: book
+    relationship: background
+    location: "Chapter 1, Corollary 6.10, p. 27 (1992)"
+    note: >-
+      In Section 2.1, Okada cites Dimca for the fact that a complex algebraic
+      variety has the homotopy type of a finite CW complex. The Lean proof
+      of PalomarKronecker.finite_homology uses a closed semialgebraic model
+      of the stable orbit space to show that its rational singular homology
+      is finite-dimensional in each degree and vanishes in high degrees.
+related_formalizations:
+  - id: https://github.com/so-okada/kronecker-euler-sources/tree/726a0b7c766465478be05d4c2ce513de47a5f468
+    relationship: builds-on
+    note: >-
+      The author distributes the Lean development with the manuscript.
+      This self-contained package includes the author's full proof library
+      with additional declarations and checks beyond the public snapshot.
+      The Challenge and Solution present six selected results.
+  - id: https://github.com/TauCetiProject/TauCeti
+    relationship: builds-on
+    note: "The geometric arguments use semialgebraic decomposition and local homology."
+  - id: https://github.com/deancureton/differential-geometry
+    relationship: builds-on
+    note: "The homology development uses Mayer–Vietoris."
+  - id: https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e
+    relationship: other
+    note: >-
+      KingWalterDiagonalContraction.lean credits the trace and diagonal
+      calculation in the Stacks development as inspiration.
+  - id: https://github.com/AxiomMath/Weil/tree/27cdb2049be62ee2911429b47f54774078450e32
+    relationship: adapts
+    note: >-
+      KroneckerReinekeWeilTopology and KroneckerReinekeWeilMaps adapt the
+      analytic topology on complex points and its functoriality. The proof
+      of Reineke.ProjPoints.stableEquiv uses these modules to identify the
+      stable complex points of Proj with the analytic stable image.
+status:
+  scope: >-
+    The six Challenge targets cover four theorems and one corollary of
+    Okada's preprint, including both assertions of Theorem 7.82. The
+    supporting library contains declarations for the 119 numbered results,
+    83 definitions, and 11 examples in Sections 1–10. Some claims follow
+    by specialization or by combining declarations. The Lean README explains
+    the indexing and the implicit steps in Lemmas 4.2 and 7.79. The
+    log-concavity conjecture in Section 11 lies outside this scope.
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT 6.x Astra", "Claude Fable 5.x"]
+      tool_setup: >-
+        The author used ChatGPT 6.x Astra and Claude Fable 5.x with MathBox
+        for mathematical discussions, manuscript preparation, and Lean formalization.
+    - method: agent
+      framework: OpenAI Codex
+      models: ["GPT-6"]
+      tool_setup: >-
+        Codex prepared the Palomar-specific Lean declarations, staging tools,
+        and metadata from the author's source files.
+  notes: >-
+    So Okada formulated the questions, conducted the discussions,
+    prepared the manuscript, organized the formalization, and takes
+    responsibility for the mathematics and presentation.
+fidelity:
+  divergences: >-
+    The formal moduli space is the topological orbit space of stable
+    complex arrow matrices. The main statement uses ordinary rational
+    singular homology. It covers positive coprime dimensions with nonempty
+    moduli space. For positive coprime dimensions, PalomarKronecker.analytic_comparison
+    proves agreement with the analytic stable image on nonemptiness and
+    Euler characteristic (Section 2.1). Under the same hypotheses,
+    PalomarKronecker.weil_comparison proves both conclusions for stable
+    complex points viewed as scheme morphisms over ℂ, and establishes
+    finite homology for this space. In Theorem 5.12 the stack counts
+    connected colored gradings. PalomarKronecker.stack_iff_height proves
+    the equivalence with the height and node conditions in Definitions 2.8
+    and 2.12 for grades bounded by m. All three comparisons are supporting
+    results in the Solution. An ambient real function represents the
+    profile on the closed interval. Only its restriction there is specified.
+    The README gives the relation to Weist's formulation, explains the
+    shifted supremum for periodic growth, and states the index conventions.
+  known_gaps: >-
+    No claim of priority, independent human verification, or formal
+    verification of the manuscript's prose is made. The novelty of the
+    selected results has not been independently assessed.
+review:
+  status: unchecked
+  notes: >-
+    This status concerns independent review of the Palomar presentation.
+    Preparation and source checks by the assisting agents do not establish
+    peer review or a separate human audit.

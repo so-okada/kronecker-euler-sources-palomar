@@ -1,0 +1,38 @@
+module
+
+public import KroneckerManuscriptExchangeDefinitions
+public import KroneckerUniversalWeightedSupportCriterion
+public import CurrentManuscriptCheck
+public import ManuscriptProofSyncAudit
+public import ConnectedConventionAudit
+public import ArrowOperatorsAudit
+public import DimensionsAudit
+public import FurtherDefinitionsAudit
+public import GluingStabilityAudit
+public import GraphHomAudit
+public import NotationAudit
+public import PriorityDefinitionsAudit
+public import FiveIssueCorrectionsAudit
+public import KroneckerManuscriptBranchCounting
+public import KroneckerManuscriptSupportEquivalence
+public import KroneckerManuscriptTraversalLifting
+public import KroneckerManuscriptTreeRigidity
+
+@[expose] public section
+
+
+/-! Integration check for the manuscript models and their audit modules.
+The queries record the axiom dependencies of the selected results.
+-/
+#print axioms KroneckerReadableMain.main
+#print axioms KroneckerReadableMain.semantic_main
+#print axioms KroneckerManuscriptFiveIssueCorrections.source_closed_flow_difference_positive
+#print axioms KroneckerManuscriptFiveIssueCorrections.internal_mark_attachments
+#print axioms KroneckerManuscriptFiveIssueCorrections.zero_budget_composition
+#print axioms KroneckerManuscriptFiveIssueCorrections.three_arrow_fiber_budget
+#print axioms KroneckerChainSkeletonTree.chain_tree
+
+#print axioms KroneckerUniversalWeightedSupportCriterion.weightedIso_dimension_relation
+#print axioms KroneckerUniversalWeightedSupportCriterion.dimension_relation_weightedIso
+#print axioms KroneckerUniversalDeckRootTorsor.deck_ext_at
+#print axioms KroneckerUniversalColoredMapRigidity.walk_agreement

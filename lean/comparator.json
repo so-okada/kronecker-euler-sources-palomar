@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PalomarKronecker.theorem_1_1",
+    "PalomarKronecker.theorem_5_12",
+    "PalomarKronecker.theorem_6_9",
+    "PalomarKronecker.theorem_7_82_finite",
+    "PalomarKronecker.theorem_7_82_limit",
+    "PalomarKronecker.corollary_10_12"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

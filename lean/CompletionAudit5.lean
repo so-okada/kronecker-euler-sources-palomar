@@ -1,0 +1,70 @@
+module
+
+public import PaperCheck
+public import KroneckerGeometricOperations
+public import KroneckerGeometricCyclic
+public import KroneckerGeometricCounts
+public import KroneckerGeometricRunEdits
+public import KroneckerGeometricCyclicBridge
+public import KroneckerCyclicWitnessTransport
+public import KroneckerGeometricCompatibility
+public import KroneckerManuscriptCorollaries
+public import KroneckerGeneralFrame
+public import KroneckerExplicitFiniteBound
+public import KroneckerCyclicCutInvariance
+public import KroneckerGeometricExchange
+public import KroneckerGeometricShadows
+public import KroneckerGeometricPeriodicRotation
+public import KroneckerSmallFrameClassification
+public import KroneckerSmallFrameCount
+public import KroneckerExactSlotCounts
+public import KroneckerManuscriptMechanicalEdits
+public import KroneckerManuscriptExamples
+public import KroneckerGeometricPrograms
+public import KroneckerManuscriptEnvelope
+
+/-!
+Display types and axiom dependencies for the balance, predecessor, and small frame
+examples, the realization of run-edits, and the upper bound on the profile in Sections
+2, 4, 6, and 10.
+-/
+
+@[expose] public section
+
+
+#check KroneckerManuscriptExamples.balanceGrading
+#print axioms KroneckerManuscriptExamples.balanceGrading
+#check KroneckerManuscriptExamples.example_boundary_balances
+#print axioms KroneckerManuscriptExamples.example_boundary_balances
+#check KroneckerManuscriptExamples.example_edge_balances
+#print axioms KroneckerManuscriptExamples.example_edge_balances
+#check KroneckerManuscriptExamples.predecessorWord
+#print axioms KroneckerManuscriptExamples.predecessorWord
+#check KroneckerManuscriptExamples.predecessorTable
+#print axioms KroneckerManuscriptExamples.predecessorTable
+#check KroneckerManuscriptExamples.example_predecessor_valid
+#print axioms KroneckerManuscriptExamples.example_predecessor_valid
+#check KroneckerManuscriptExamples.example_predecessor_values
+#print axioms KroneckerManuscriptExamples.example_predecessor_values
+#check KroneckerManuscriptExamples.smallFrame
+#print axioms KroneckerManuscriptExamples.smallFrame
+#check KroneckerManuscriptExamples.small_frame_word
+#print axioms KroneckerManuscriptExamples.small_frame_word
+#check KroneckerManuscriptExamples.small_frame_euler
+#print axioms KroneckerManuscriptExamples.small_frame_euler
+#check KroneckerPaperPaths.EditProgram
+#print axioms KroneckerPaperPaths.EditProgram
+#check KroneckerPaperPaths.EditProgram.toRaw
+#print axioms KroneckerPaperPaths.EditProgram.toRaw
+#check KroneckerPaperPaths.rawProgram_realization
+#print axioms KroneckerPaperPaths.rawProgram_realization
+#check KroneckerPaperPaths.same_steps_translation
+#print axioms KroneckerPaperPaths.same_steps_translation
+#check KroneckerPaperPaths.rawProgram_translated_target
+#print axioms KroneckerPaperPaths.rawProgram_translated_target
+#check KroneckerPaperPaths.mechanical_path_edits
+#print axioms KroneckerPaperPaths.mechanical_path_edits
+#check KroneckerPaperPathGradings.geometric_composition
+#print axioms KroneckerPaperPathGradings.geometric_composition
+#check KroneckerManuscriptCorollaries.profile_envelope
+#print axioms KroneckerManuscriptCorollaries.profile_envelope
